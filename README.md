@@ -1,5 +1,7 @@
 # HellWorld
-<a href="https://github.com/salo368/HellWorld/blob/main/README_Spa.md">(Versión español)</a>
+<a href="README_Spa.md">(Versión español)</a>
+
+> 👥 Team project from Universidad del Norte, built with [salo368](https://github.com/salo368).
 
 Mini game made with a 2D proto-graphic engine in Java
 
@@ -27,7 +29,7 @@ Here are some visuals that illustrate the game in action:
 
 ## How to Use
 
-1. Clone this repository: `git clone https://github.com/salo368/HellWorld.git`
+1. Clone this repository: `git clone https://github.com/Sconstante/HellWorld.git`
 2. Open the project in your preferred Java development environment.
 3. Run the main class of the game, which contains the `main` method.
 4. A game window will open with the start screen.

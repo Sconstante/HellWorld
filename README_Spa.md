@@ -1,5 +1,7 @@
 # HellWorld
 
+> 👥 Proyecto en equipo de la Universidad del Norte, hecho con [salo368](https://github.com/salo368).
+
 Mini juego creado con un proto-motor gráfico en 2D con Java
 
 El proyecto HellWorld es un mini juego desarrollado en Java que presenta elementos gráficos en 2D. Desde su inicio, se creó completamente desde cero, convirtiéndolo en un proto-motor gráfico en 2D. Este juego ofrece una experiencia de juego única, desafiante y visualmente emocionante.
@@ -26,7 +28,7 @@ Aquí tienes algunas imágenes que ilustran el juego en acción:
 
 ## Cómo Utilizarlo
 
-1. Clona este repositorio: `git clone https://github.com/salo368/HellWorld.git`
+1. Clona este repositorio: `git clone https://github.com/Sconstante/HellWorld.git`
 2. Abre el proyecto en tu entorno de desarrollo de Java preferido.
 3. Ejecuta la clase principal del juego, que contiene el método `main`.
 4. Se abrirá una ventana de juego con la pantalla de inicio.
